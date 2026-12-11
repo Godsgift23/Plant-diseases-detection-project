@@ -2,7 +2,7 @@
 
 A CNN that classifies tomato leaf photos into 9 diseases or healthy.
 
-**Live app:** add link
+**Live app:** https://plant-diseases-detection-project-vkxxrw5xg7modmegc4hfpz.streamlit.app/
 
 ## Data
 PlantVillage (tomato images): https://github.com/spMohanty/PlantVillage-Dataset
